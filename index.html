@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio — AI Engineer</title>
+  <title>Nguyễn Trương Cao Sơn — Data Science &amp; Edge AI Portfolio</title>
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Segoe+UI:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <!-- Phosphor Icons -->
   <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
 </head>
@@ -17,12 +17,12 @@
   <nav class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">
-        <span class="logo-name">Ngô Ý Nhi</span>
+        <span class="logo-name">Nguyễn Trương Cao Sơn</span>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" class="nav-link" data-text="Về tôi">Về tôi</a></li>
         <li><a href="#projects" class="nav-link" data-text="Dự án">Dự án</a></li>
-        <li><a href="#certificates" class="nav-link" data-text="Chứng chỉ">Chứng chỉ</a></li>
+        <li><a href="#certificates" class="nav-link" data-text="Học vấn & Chứng chỉ">Chứng chỉ</a></li>
         <li><a href="#contact" class="nav-link" data-text="Liên hệ">Liên hệ</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
@@ -35,18 +35,19 @@
   <section class="hero" id="hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-content">
-      <div class="hero-tag reveal-up">AI Engineer · Student</div>
+      <div class="hero-tag reveal-up"><span id="typingText">Data Science · Edge AI &amp; Security</span></div>
       <h1 class="hero-title reveal-up delay-1">
-        Xây dựng<br />
-        <span class="gradient-text">tương lai</span> với<br />
-        trí tuệ nhân tạo
+        Tối ưu<br />
+        <span class="gradient-text">dữ liệu &amp; AI</span><br />
+        cho hệ thống thực tiễn
       </h1>
       <p class="hero-desc reveal-up delay-2">
-        Đam mê Computer Vision, Generative AI và ứng dụng Deep Learning vào các bài toán thực tiễn.
-        Đang trên con đường trở thành AI Engineer chuyên nghiệp.
+        Sinh viên năm 4 chuyên ngành Khoa học Dữ liệu tại Đại học Sài Gòn, đam mê Edge AI, kiến trúc vi xử lý (SoC), Big Data và An toàn thông tin.
+        Đang tìm kiếm cơ hội thực tập (Intern) để ứng dụng kiến thức vào thực tế.
       </p>
       <div class="hero-cta reveal-up delay-3">
         <a href="#projects" class="btn-primary">Xem dự án <i class="ph ph-arrow-right"></i></a>
+        <a href="./cert/CV_NguyenTruongCaoSon.pdf" target="_blank" class="btn-ghost"><i class="ph ph-file-pdf"></i> Xem CV</a>
         <a href="#contact" class="btn-ghost">Liên hệ</a>
       </div>
     </div>
@@ -55,7 +56,7 @@
       <div class="avatar-wrap">
         <img
           src="./images/ava1.jpg"
-          alt="Avatar"
+          alt="Nguyễn Trương Cao Sơn"
           class="avatar-img"
           onerror="this.onerror=null; this.src='./images/ava2.jpg';"
         />
@@ -78,20 +79,23 @@
         <div class="about-text">
           <h2 class="section-title reveal-up">Tôi là ai?</h2>
           <p class="about-para reveal-up delay-1">
-            Mình là <strong>Ngô Ý Nhi</strong>, sinh viên năm 3 ngành Công nghệ thông tin, với niềm đam mê mãnh liệt
-            với Trí tuệ nhân tạo. Từ những ngày đầu tiếp xúc với AI, mình đã bị cuốn hút bởi khả năng của nó trong việc giải quyết các vấn đề phức tạp và tạo ra những điều mới mẻ.
+            Mình là <strong>Nguyễn Trương Cao Sơn</strong>, sinh viên năm 4 chuyên ngành <em>Khoa học dữ liệu</em> tại
+            Trường Đại học Sài Gòn (2023–2026), với niềm đam mê sâu sắc với kiến trúc vi xử lý, <em>Edge AI</em> và <em>An toàn thông tin</em>.
           </p>
           <p class="about-para reveal-up delay-2">
-            Mình tin rằng AI không chỉ là công cụ mà là ngôn ngữ của tương lai. Mỗi model được train,
-            mỗi pipeline được xây dựng đều là một bước tiến trên con đường đó.
+            Mình sở hữu nền tảng vững chắc về mô hình Trí tuệ nhân tạo, xử lý luồng dữ liệu lớn thời gian thực và cách tối ưu hóa
+            thuật toán để vận hành hiệu quả trên phần cứng. Mình luôn chủ động cập nhật các dòng <em>SoC (System-on-Chip)</em> hiệu năng cao,
+            giải pháp bảo mật phần cứng, đồng thời yêu thích nghiên cứu khoa học, thi đấu AI/An ninh mạng và thể thao (bóng chuyền, bóng đá).
           </p>
           <div class="skills-grid reveal-up delay-3">
-            <div class="skill-tag">Python</div>
-            <div class="skill-tag">PyTorch</div>
-            <div class="skill-tag">FrontEnd(HTML, CSS, JavaScript)</div>
-            <div class="skill-tag">BackEnd(Node.js)</div>
-            <div class="skill-tag">Microsoft SQL Server</div>
-            <div class="skill-tag">Thiết kế UI/UX</div>
+            <div class="skill-tag">Python · R · C/C++</div>
+            <div class="skill-tag">PyTorch · TensorFlow · Scikit-learn · LightGBM</div>
+            <div class="skill-tag">Apache Kafka · Apache Spark · Docker</div>
+            <div class="skill-tag">SQL · MySQL</div>
+            <div class="skill-tag">Streamlit · OpenCV · skfuzzy</div>
+            <div class="skill-tag">Edge AI &amp; Kiến trúc SoC</div>
+            <div class="skill-tag">An ninh mạng &amp; SOC</div>
+            <div class="skill-tag">Nghiên cứu &amp; Thiết kế Hệ thống</div>
           </div>
         </div>
         <div class="about-stats reveal-right delay-1">
@@ -99,14 +103,28 @@
             <div class="stat-number-wrapper">
               <span class="stat-num" data-target="10">0</span><span class="stat-num">+</span>
             </div>
-            <span class="stat-label">Dự án hoàn thành</span>
+            <span class="stat-label">Dự án &amp; Nghiên cứu</span>
           </div>
 
           <div class="stat-card">
             <div class="stat-number-wrapper">
-              <span class="stat-num" data-target="8">0</span><span class="stat-num">+</span>
+              <span class="stat-num" data-target="4">0</span>
             </div>
-            <span class="stat-label">Chứng chỉ</span>
+            <span class="stat-label">Năm học Khoa học Dữ liệu (SGU)</span>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number-wrapper">
+              <span class="stat-num stat-text">B2</span>
+            </div>
+            <span class="stat-label">EF SET Reading &amp; Writing</span>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number-wrapper">
+              <span class="stat-num" data-target="6">0</span>
+            </div>
+            <span class="stat-label">Công trình nổi bật</span>
           </div>
         </div>
       </div>
@@ -118,156 +136,195 @@
     <div class="container">
       <div class="section-label reveal-left">// 02 — Dự án</div>
       <h2 class="section-title reveal-up">Công trình nổi bật</h2>
-      <p class="section-sub reveal-up delay-1">Những dự án và nghiên cứu tôi đã thực hiện và đóng góp</p>
+      <p class="section-sub reveal-up delay-1">Những dự án cá nhân, hệ thống dữ liệu và nghiên cứu khoa học mình đã thực hiện (2023–2026)</p>
 
       <div class="projects-grid">
 
         <article class="project-card reveal-up delay-1" data-id="1">
           <div class="card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&h=340&fit=crop" alt="Salient Object Segmentation" class="card-img" />
+            <img src="./images/soc-dashboard.png" alt="Hệ thống SOC & Big Data Analytics" class="card-img" />
             <div class="card-overlay">
-              <a href="./cert/VisualSalience.pdf" target="_blank" class="overlay-btn">Xem chi tiết <i class="ph ph-arrow-up-right"></i></a>
+              <a href="./cert/SOC_BigData_Report.pdf" target="_blank" class="overlay-btn">Xem báo cáo <i class="ph ph-arrow-up-right"></i></a>
             </div>
           </div>
           <div class="card-body">
             <div class="card-tags">
               <span class="tag featured">⭐ Featured</span>
-              <span class="tag">Deep Learning</span>
+              <span class="tag">Big Data · Security</span>
             </div>
-            <h3 class="card-title">BEAT-Unet: Salient Object Segmentation</h3>
-            <p class="card-desc">Nghiên cứu kiến trúc mạng U-Net kết hợp Transformer bottleneck, module dò biên học được (Learnable Edge) và Attention Gate. Sử dụng hàm mất mát lai (BCE + Dice). Huấn luyện trên tập DUTS-TR đạt hiệu suất cao trong việc phân đoạn các đối tượng nổi bật trên nền phức tạp.</p>
+            <h3 class="card-title">Hệ thống SOC &amp; Big Data Analytics</h3>
+            <p class="card-desc">Xây dựng luồng xử lý web logs thời gian thực với Apache Kafka, Apache Spark và Docker để phát hiện tấn công mạng, truy vết xâm nhập (blacklist IP) và phân tích chỉ số kinh doanh (BI).</p>
             <div class="card-tech">
-              <span>PyTorch</span><span>Transformer</span><span>U-Net</span>
+              <span>Apache Kafka</span><span>Apache Spark</span><span>Docker</span>
             </div>
             <div class="card-links">
-              <a href="pdf/VisualSalience.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Research Paper</a>
+              <a href="https://github.com/SGHPK0905/Bigdata" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+              <a href="./cert/SOC_BigData_Report.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Report PDF</a>
             </div>
           </div>
         </article>
 
         <article class="project-card reveal-up delay-2" data-id="2">
           <div class="card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=340&fit=crop" alt="Medical MRI" class="card-img" />
+            <img src="./images/misoa-tsp.png" alt="Tối ưu hóa Lộ trình Logistics MISOA" class="card-img" />
             <div class="card-overlay">
-              <a href="./cert/Super_Resolution_Medical.pdf" target="_blank" class="overlay-btn">Xem chi tiết <i class="ph ph-arrow-up-right"></i></a>
+              <a href="./cert/MISOA_TSP_Report.pdf" target="_blank" class="overlay-btn">Xem báo cáo <i class="ph ph-arrow-up-right"></i></a>
             </div>
           </div>
           <div class="card-body">
             <div class="card-tags">
-              <span class="tag">Machine Learning</span>
-              <span class="tag">Computer Vision</span>
+              <span class="tag">AI · Optimization</span>
+              <span class="tag">Logistics</span>
             </div>
-            <h3 class="card-title">Super Resolution For Medical Image</h3>
-            <p class="card-desc">Đề xuất phương pháp siêu phân giải ảnh cộng hưởng từ (MRI) kết hợp thuật toán Optical Flow TV-L1 để đăng ký ảnh và cơ chế tiêm chi tiết tần số cao có chọn lọc (FI-SR). Đánh giá trên tập dữ liệu IXI, giúp phục hồi chi tiết mô tinh vi mà không cần huấn luyện mô hình học sâu.</p>
+            <h3 class="card-title">Tối ưu hóa Lộ trình Logistics (MISOA-TSP)</h3>
+            <p class="card-desc">Phát triển Web App (Python, Streamlit) ứng dụng thuật toán Đàn mòng biển cải tiến đa chiến lược (MISOA) kết hợp Ánh xạ hỗn mang Logistic và bước nhảy Lévy để giải bài toán TSP, tối ưu chi phí và thời gian vận chuyển.</p>
             <div class="card-tech">
-              <span>Optical Flow</span><span>Machine Learning</span><span>CLAHE</span>
+              <span>Python</span><span>Streamlit</span><span>MISOA</span>
             </div>
             <div class="card-links">
-              <a href="./cert/Super_Resolution_Medical.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Research Paper</a>
+              <a href="https://github.com/SGHPK0905/SOA_AI" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+              <a href="./cert/MISOA_TSP_Report.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Report PDF</a>
             </div>
           </div>
         </article>
 
         <article class="project-card reveal-up delay-3" data-id="3">
           <div class="card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&h=340&fit=crop" alt="E-commerce Website" class="card-img" />
+            <img src="./images/pm25-modeling.png" alt="Phân tích Dữ liệu Không khí PM2.5" class="card-img" />
             <div class="card-overlay">
-              <a href="https://github.com/TruongAnhKietK49/MuaRightWeb" target="_blank" class="overlay-btn">Xem mã nguồn <i class="ph ph-arrow-up-right"></i></a>
+              <a href="./cert/PM25_Mathematical_Modeling.pdf" target="_blank" class="overlay-btn">Xem báo cáo <i class="ph ph-arrow-up-right"></i></a>
             </div>
           </div>
           <div class="card-body">
             <div class="card-tags">
-              <span class="tag">Web Dev</span>
-              <span class="tag">Software Engineering</span>
+              <span class="tag">Mathematical Modeling</span>
+              <span class="tag">Health Risk</span>
             </div>
-            <h3 class="card-title">MuaRightWeb - Nền tảng Bán Nước Hoa</h3>
-            <p class="card-desc">Đồ án môn Công nghệ phần mềm xây dựng website thương mại điện tử. Trực tiếp đảm nhận vai trò phát triển Frontend và Backend cho phân hệ Quản lý người bán (Seller) và xây dựng một phần chức năng điều phối cho bộ phận Giao hàng (Shipper).</p>
+            <h3 class="card-title">Phân tích Dữ liệu Không khí (PM2.5)</h3>
+            <p class="card-desc">Ứng dụng mô hình hóa đa tầng tích hợp phương trình vi phân (ODE Box Model) và phân phối Poisson để phân tích diễn biến bụi mịn PM2.5, đánh giá tác động phát thải và dự báo rủi ro sức khỏe.</p>
             <div class="card-tech">
-              <span>Frontend</span><span>Backend</span><span>Database</span>
+              <span>ODE Model</span><span>Poisson</span><span>Python</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/TruongAnhKietK49/MuaRightWeb" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+              <a href="https://github.com/SGHPK0905/PPNCKH_5Bros" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+              <a href="./cert/PM25_Mathematical_Modeling.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Report PDF</a>
             </div>
           </div>
         </article>
 
-      </div></div>
+        <article class="project-card reveal-up delay-1" data-id="4">
+          <div class="card-img-wrap">
+            <img src="./images/fuzzy-washer.png" alt="Mô phỏng Máy giặt Thông minh Fuzzy Logic" class="card-img" />
+            <div class="card-overlay">
+              <a href="./cert/Fuzzy_Smart_Washing_Machine.pdf" target="_blank" class="overlay-btn">Xem báo cáo <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Intelligent Systems</span>
+              <span class="tag">Fuzzy Control</span>
+            </div>
+            <h3 class="card-title">Mô phỏng Máy giặt Thông minh (Fuzzy Logic)</h3>
+            <p class="card-desc">Thiết kế bộ điều khiển logic mờ đa biến bằng Python (skfuzzy) và giao diện Streamlit tương tác để tự động hóa chu trình giặt, tối ưu nước/nhiệt độ và mô phỏng tham số thời gian thực.</p>
+            <div class="card-tech">
+              <span>Python</span><span>skfuzzy</span><span>Streamlit</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/SGHPK0905/Intelligent-Computing" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+              <a href="./cert/Fuzzy_Smart_Washing_Machine.pdf" target="_blank" class="card-link"><i class="ph ph-file-pdf"></i> Report PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-2" data-id="5">
+          <div class="card-img-wrap">
+            <img src="./images/cyberviz5.png" alt="CyberViz5 Fraud Analytics Dashboard" class="card-img" />
+            <div class="card-overlay">
+              <a href="https://github.com/SGHPK0905/-CyberViz5" target="_blank" class="overlay-btn">Xem mã nguồn <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Data Visualization</span>
+              <span class="tag">Fraud Detection</span>
+            </div>
+            <h3 class="card-title">CyberViz5: Phân tích Gian lận TMĐT</h3>
+            <p class="card-desc">Trực quan hóa dữ liệu và phân tích rủi ro gian lận giao dịch thương mại điện tử trên 590K+ giao dịch từ bộ dữ liệu IEEE-CIS Fraud Detection với dashboard tương tác đa chiều và phân tích xu hướng LOESS.</p>
+            <div class="card-tech">
+              <span>Python</span><span>IEEE-CIS</span><span>Interactive BI</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/SGHPK0905/-CyberViz5" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-3" data-id="6">
+          <div class="card-img-wrap">
+            <img src="./images/image-captioning.png" alt="Image Captioning & Chuyển ngữ Anh-Việt" class="card-img" />
+            <div class="card-overlay">
+              <a href="https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231" target="_blank" class="overlay-btn">Xem mã nguồn <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Deep Learning</span>
+              <span class="tag">CV &amp; NLP</span>
+            </div>
+            <h3 class="card-title">Image Captioning &amp; Chuyển ngữ Anh–Việt</h3>
+            <p class="card-desc">Xây dựng pipeline Deep Learning (ResNet-50/ViT-B/16, Bahdanau Attention, Transformer Decoder) trên Flickr8k kết hợp Beam Search và mô hình EnViT5 chuyển ngữ Anh–Việt thích ứng ngữ cảnh.</p>
+            <div class="card-tech">
+              <span>PyTorch</span><span>ViT-B/16</span><span>EnViT5</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231" target="_blank" class="card-link"><i class="ph ph-github-logo"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
   </section>
 
-<section class="section certificates" id="certificates">
+  <!-- ═══════════════════════════════════════ EDUCATION & CERTIFICATES ═══ -->
+  <section class="section certificates" id="certificates">
     <div class="container">
-      <div class="section-label reveal-left">// 03 — Chứng chỉ</div>
-      <h2 class="section-title reveal-up">Chứng chỉ & Khóa học</h2>
+      <div class="section-label reveal-left">// 03 — Học vấn &amp; Chứng chỉ</div>
+      <h2 class="section-title reveal-up">Học vấn, Chứng chỉ &amp; Nghiên cứu</h2>
 
       <div class="cert-timeline">
 
         <div class="cert-item reveal-left" data-year="2026">
           <div class="cert-dot"></div>
           <div class="cert-card">
-            <div class="cert-logo google">
-              <i class="ph ph-google-logo"></i>
+            <div class="cert-logo efset">
+              <i class="ph ph-certificate"></i>
             </div>
             <div class="cert-info">
-              <span class="cert-issuer">Google Cloud Skills Boost</span>
-              <h3 class="cert-name">Gemini for Data Scientists and Analysts</h3>
-              <p class="cert-desc">Cách sử dụng Gemini để tối ưu hóa quy trình làm việc với dữ liệu. Thực hành phân tích dữ liệu trên BigQuery. Phân cụm K-means và thiết kế mô hình kết nối LLM với sự trợ giúp của AI.</p>
+              <span class="cert-issuer">EF Standard English Test (EF SET)</span>
+              <h3 class="cert-name">EF SET Certificate — Reading &amp; Writing: B2 (Overall: B1)</h3>
+              <p class="cert-desc">Kỹ năng Đọc &amp; Viết đạt mức B2 (Cao Trung Cấp). Có khả năng đọc hiểu tốt tài liệu chuyên ngành, nghiên cứu học thuật và viết báo cáo kỹ thuật bằng tiếng Anh.</p>
               <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-clock"></i> 3 giờ hoàn thành</span>
-                <a href="cert/Gemini for Data Scientists and Analysts _ Google Skills.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
+                <span class="cert-date"><i class="ph ph-translate"></i> Reading &amp; Writing: B2</span>
+                <a href="https://cert.efset.org/vi/X3acjM" target="_blank" class="cert-verify">Xác thực chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="cert-item reveal-right" data-year="2026">
+        <div class="cert-item reveal-right" data-year="2023–2026">
           <div class="cert-dot"></div>
           <div class="cert-card">
-            <div class="cert-logo linkedin">
-              <i class="ph ph-linkedin-logo"></i>
+            <div class="cert-logo sgu">
+              <i class="ph ph-graduation-cap"></i>
             </div>
             <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Python for Students</h3>
-              <p class="cert-desc">Nắm vững các khái niệm và kỹ năng cốt lõi của ngôn ngữ lập trình Python, nền tảng bắt buộc để xây dựng các mô hình Machine Learning và Deep Learning.</p>
+              <span class="cert-issuer">Trường Đại học Sài Gòn (SGU)</span>
+              <h3 class="cert-name">Sinh viên năm 4 — Ngành Khoa học Dữ liệu (Khoa Toán - Ứng dụng)</h3>
+              <p class="cert-desc">Đang theo học chuyên ngành Khoa học Dữ liệu. Các môn học trọng tâm: Khai phá &amp; Phân tích Dữ liệu, Trí tuệ Nhân tạo, Kiến trúc máy tính, Hệ điều hành, Học máy, Học sâu, Xử lý dữ liệu lớn và An ninh mạng.</p>
               <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-clock"></i> 1 giờ 8 phút hoàn thành</span>
-                <a href="cert/CertificateOfCompletion_Python for Students.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="cert-item reveal-left" data-year="2026">
-          <div class="cert-dot"></div>
-          <div class="cert-card">
-            <div class="cert-logo linkedin">
-              <i class="ph ph-chart-bar"></i>
-            </div>
-            <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Learning Data Analytics: 1 Foundations</h3>
-              <p class="cert-desc">Hiểu nền tảng về Phân tích Dữ liệu (Data Analytics) và Thống kê (Statistics), hỗ trợ xây dựng Data Pipeline hiệu quả.</p>
-              <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-calender"></i> 3 , 2026</span>
-                <a href="cert/CertificateOfCompletion_Learning Data Analytics 1 Foundations (1).pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="cert-item reveal-right" data-year="2026">
-          <div class="cert-dot"></div>
-          <div class="cert-card">
-            <div class="cert-logo linkedin">
-              <i class="ph ph-brain"></i>
-            </div>
-            <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Deep Learning: Getting Started</h3>
-              <p class="cert-desc">Xây dựng hiểu biết nền tảng về Deep Learning, tạo bước đệm vững chắc trước khi tiến vào các mạng nơ-ron phức tạp như CNN, U-Net.</p>
-              <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-calendar"></i> Tháng 4, 2026</span>
-                <a href="cert/CertificateOfCompletion_Deep Learning Getting Started.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
+                <span class="cert-date"><i class="ph ph-calendar"></i> 2023 – Hiện tại (Năm 4) · TP. Hồ Chí Minh</span>
+                <a href="./cert/CV_NguyenTruongCaoSon.pdf" target="_blank" class="cert-verify">Xem CV PDF <i class="ph ph-arrow-up-right"></i></a>
               </div>
             </div>
           </div>
@@ -276,16 +333,16 @@
         <div class="cert-item reveal-left" data-year="2026">
           <div class="cert-dot"></div>
           <div class="cert-card">
-            <div class="cert-logo linkedin">
-              <i class="ph ph-chat-teardrop-text"></i>
+            <div class="cert-logo research">
+              <i class="ph ph-flask"></i>
             </div>
             <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Introduction to Large Language Models</h3>
-              <p class="cert-desc">Nắm bắt xu hướng công nghệ mới về Mô hình ngôn ngữ lớn (LLMs) và các ứng dụng thực tế của Generative AI.</p>
+              <span class="cert-issuer">Nghiên cứu Khoa học Sinh viên (NCKH 2026)</span>
+              <h3 class="cert-name">Pipeline Dự báo Bụi mịn PM2.5 &amp; Đánh giá Đa thành phố (LOCO)</h3>
+              <p class="cert-desc">Thiết kế pipeline thực nghiệm hoàn chỉnh với Random Forest, Extra Trees, XGBoost, mô phỏng phơi nhiễm sức khỏe GAM Spline-Poisson và đánh giá tổng quát hóa xuyên thành phố.</p>
               <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-clock"></i> 1 giờ 17 phút hoàn thành</span>
-                <a href="cert/CertificateOfCompletion_Introduction to Large Language Models.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
+                <span class="cert-date"><i class="ph ph-calendar"></i> 2025 – 2026</span>
+                <a href="https://github.com/SGHPK0905/PPNCKH_5Bros" target="_blank" class="cert-verify">Xem trên GitHub <i class="ph ph-arrow-up-right"></i></a>
               </div>
             </div>
           </div>
@@ -294,52 +351,16 @@
         <div class="cert-item reveal-right" data-year="2026">
           <div class="cert-dot"></div>
           <div class="cert-card">
-            <div class="cert-logo linkedin">
-              <i class="ph ph-translate"></i>
+            <div class="cert-logo edgeai">
+              <i class="ph ph-cpu"></i>
             </div>
             <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Natural Language Processing Fundamentals by Pearson</h3>
-              <p class="cert-desc">Kiến thức nền tảng về Xử lý ngôn ngữ tự nhiên (NLP), giúp mở rộng tư duy xử lý dữ liệu phi cấu trúc (văn bản).</p>
+              <span class="cert-issuer">Định hướng &amp; Sở thích Công nghệ</span>
+              <h3 class="cert-name">Edge AI · Kiến trúc Vi xử lý (SoC) · Bảo mật Phần cứng</h3>
+              <p class="cert-desc">Thường xuyên cập nhật tin tức về các dòng vi xử lý và SoC hiệu năng cao, tham gia các cuộc thi về AI / An ninh mạng, giải thuật trên NeetCode và rèn luyện thể thao (bóng chuyền, bóng đá).</p>
               <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-clock"></i> 6 giờ 10 phút hoàn thành</span>
-                <a href="cert/CertificateOfCompletion_Natural Language Processing NLP Fundamentals by Pearson.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="cert-item reveal-left" data-year="2026">
-          <div class="cert-dot"></div>
-          <div class="cert-card">
-            <div class="cert-logo nodejs">
-              <i class="ph ph-file-code"></i>
-            </div>
-            <div class="cert-info">
-              <span class="cert-issuer">LinkedIn Learning</span>
-              <h3 class="cert-name">Node.js Essential Training</h3>
-              <p class="cert-desc">Nắm vững lập trình backend với Node.js, phục vụ trực tiếp cho việc viết API để triển khai (serve) mô hình AI ra thực tế.</p>
-              <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-calendar"></i> Tháng 3, 2026</span>
-                <a href="cert/CertificateOfCompletion_Node.js Essential Training.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="cert-item reveal-right" data-year="2026">
-          <div class="cert-dot"></div>
-          <div class="cert-card">
-            <div class="cert-logo mendix">
-              <i class="ph ph-devices"></i>
-            </div>
-            <div class="cert-info">
-              <span class="cert-issuer">Mendix Academy</span>
-              <h3 class="cert-name">Mendix Rapid Developer Certification</h3>
-              <p class="cert-desc">Năng lực phát triển ứng dụng nhanh (Rapid Development) bằng nền tảng low-code, giúp rút ngắn thời gian xây dựng giao diện demo hệ thống AI.</p>
-              <div class="cert-meta">
-                <span class="cert-date"><i class="ph ph-calendar"></i> Tháng 3, 2026</span>
-                <a href="cert/MendixRapidDeveloperCertification-108091.pdf_FirstPage.pdf" target="_blank" class="cert-verify">Xem chứng chỉ <i class="ph ph-arrow-up-right"></i></a>
+                <span class="cert-date"><i class="ph ph-code"></i> NeetCode &amp; Cybersecurity</span>
+                <a href="https://github.com/SGHPK0905/neetcode-submissions" target="_blank" class="cert-verify">Xem repository <i class="ph ph-arrow-up-right"></i></a>
               </div>
             </div>
           </div>
@@ -357,30 +378,37 @@
         <div class="contact-left">
           <h2 class="section-title reveal-up">Hãy kết nối<br /><span class="gradient-text">cùng nhau</span></h2>
           <p class="contact-desc reveal-up delay-1">
-            Mình luôn sẵn sàng cho những cơ hội mới — dù là cộng tác, internship hay chỉ đơn giản là một cuộc trò chuyện về AI.
+            Mình đang tìm kiếm cơ hội thực tập (Intern) trong lĩnh vực Khoa học Dữ liệu, AI Engineer, Big Data hoặc An toàn thông tin — luôn sẵn sàng học hỏi và đóng góp cho doanh nghiệp.
           </p>
           <div class="contact-links reveal-up delay-2">
-            <a href="mailto:nguyenvana@email.com" class="social-link">
+            <a href="mailto:sonpropk@gmail.com" class="social-link">
               <div class="social-icon"><i class="ph ph-envelope"></i></div>
               <div class="social-text">
                 <span class="social-label">Email</span>
-                <span class="social-val">ngoynhi2601@email.com</span>
+                <span class="social-val">sonpropk@gmail.com</span>
               </div>
             </a>
-            <a href="https://github.com" target="_blank" class="social-link">
+            <a href="tel:+84374078538" class="social-link">
+              <div class="social-icon"><i class="ph ph-phone"></i></div>
+              <div class="social-text">
+                <span class="social-label">Điện thoại</span>
+                <span class="social-val">+84 374 078 538</span>
+              </div>
+            </a>
+            <a href="https://github.com/SGHPK0905" target="_blank" class="social-link">
               <div class="social-icon"><i class="ph ph-github-logo"></i></div>
               <div class="social-text">
                 <span class="social-label">GitHub</span>
-                <span class="social-val">https://github.com/Ynhi49cnttc</span>
+                <span class="social-val">github.com/SGHPK0905</span>
               </div>
             </a>
-            <a href="https://linkedin.com" target="_blank" class="social-link">
-              <div class="social-icon"><i class="ph ph-linkedin-logo"></i></div>
+            <div class="social-link">
+              <div class="social-icon"><i class="ph ph-map-pin"></i></div>
               <div class="social-text">
-                <span class="social-label">LinkedIn</span>
-                <span class="social-val">www.linkedin.com/in/ngô-ý-nhi-3818323b4</span>
+                <span class="social-label">Địa điểm</span>
+                <span class="social-val">Quận 3, TP. Hồ Chí Minh</span>
               </div>
-            </a>
+            </div>
           </div>
         </div>
 
@@ -388,7 +416,7 @@
           <form class="contact-form" id="contactForm" novalidate>
             <div class="form-group">
               <label for="fname">Tên của bạn</label>
-              <input type="text" id="fname" name="name" placeholder="Nguyen Van B" autocomplete="off" />
+              <input type="text" id="fname" name="name" placeholder="Nguyen Van A" autocomplete="off" />
               <span class="form-error" id="nameErr"></span>
             </div>
             <div class="form-group">
@@ -398,7 +426,7 @@
             </div>
             <div class="form-group">
               <label for="fsubject">Chủ đề</label>
-              <input type="text" id="fsubject" name="subject" placeholder="Cộng tác dự án AI" autocomplete="off" />
+              <input type="text" id="fsubject" name="subject" placeholder="Cơ hội thực tập Data Science / AI" autocomplete="off" />
               <span class="form-error" id="subjectErr"></span>
             </div>
             <div class="form-group">
@@ -424,7 +452,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
-        <span class="footer-copy">© 2026 Ngô Ý Nhi</span>
+        <span class="footer-copy">© 2026 Nguyễn Trương Cao Sơn</span>
         <a href="#hero" class="back-top"><i class="ph ph-arrow-up"></i></a>
       </div>
     </div>

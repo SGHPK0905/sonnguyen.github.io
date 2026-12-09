@@ -99,7 +99,6 @@
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
-        // Unobserve after reveal to save resources
         observer.unobserve(entry.target);
       }
     });
@@ -151,45 +150,71 @@
    5. PROJECT MODAL
    ══════════════════════════════════════════════════════ */
 (function initModal() {
-  const overlay = document.getElementById('modalOverlay');
-  const modal   = document.getElementById('modal');
+  const overlay  = document.getElementById('modalOverlay');
   const closeBtn = document.getElementById('modalClose');
   const content  = document.getElementById('modalContent');
 
   const projects = {
     1: {
-      title: 'BEAT-Unet: Salient Object Segmentation',
-      img:   './images/visualsalience.png',
-      desc: `Nghiên cứu kiến trúc mạng U-Net kết hợp Transformer bottleneck, module dò biên học được (Learnable Edge) và Attention Gate. Sử dụng hàm mất mát lai (BCE + Dice) giúp cân bằng độ chính xác pixel và tính toàn vẹn cấu trúc. Huấn luyện trên tập DUTS-TR đạt hiệu suất cao trong việc phân đoạn các đối tượng nổi bật trên nền phức tạp.`,
-      tech: ['PyTorch', 'Transformer', 'U-Net', 'Computer Vision', 'Deep Learning'],
-      link: './cert/VisualSalience.pdf',
-      linkType: 'paper'
+      title: 'Hệ thống SOC & Big Data Analytics',
+      img: './images/soc-dashboard.png',
+      desc: `Xây dựng luồng xử lý web logs thời gian thực sử dụng Apache Kafka, Apache Spark và Docker để giám sát an ninh mạng (SOC), phát hiện tấn công xâm nhập, tự động đưa IP bất thường vào danh sách đen và trực quan hóa chỉ số kinh doanh (BI).`,
+      tech: ['Apache Kafka', 'Apache Spark', 'Docker', 'Python', 'Cybersecurity', 'BI'],
+      github: 'https://github.com/SGHPK0905/Bigdata',
+      pdf: './cert/SOC_BigData_Report.pdf'
     },
     2: {
-      title: 'Super Resolution For Medical Image',
-      img:   './images/SuperResolution.png',
-      desc: `Đề xuất phương pháp siêu phân giải ảnh cộng hưởng từ (MRI) kết hợp thuật toán Optical Flow TV-L1 để căn chỉnh hình học và cơ chế tiêm chi tiết tần số cao có chọn lọc (FI-SR). Phương pháp giúp khôi phục chi tiết các mô tinh vi mà không cần huấn luyện mô hình học sâu, kết hợp CLAHE tăng cường tương phản. Đánh giá trên tập dữ liệu IXI.`,
-      tech: ['Optical Flow', 'Machine Learning', 'CLAHE', 'Medical AI'],
-      link: './cert/Super_Resolution_Medical.pdf',
-      linkType: 'paper'
+      title: 'Tối ưu hóa Lộ trình Logistics (MISOA-TSP)',
+      img: './images/misoa-tsp.png',
+      desc: `Phát triển Web App (Python, Streamlit) ứng dụng thuật toán Đàn mòng biển cải tiến đa chiến lược (MISOA) kết hợp Ánh xạ hỗn mang Logistic, tham số kiểm soát phi tuyến và bước nhảy Lévy để giải bài toán người giao hàng (TSP), giúp tối ưu chi phí và thời gian vận chuyển.`,
+      tech: ['Python', 'Streamlit', 'MISOA', 'TSP', 'Optimization'],
+      github: 'https://github.com/SGHPK0905/SOA_AI',
+      pdf: './cert/MISOA_TSP_Report.pdf'
     },
     3: {
-      title: 'MuaRightWeb - Nền tảng Bán Nước Hoa',
-      img:   './images/MuaRightWeb.png',
-      desc: `Đồ án môn Công nghệ phần mềm xây dựng website thương mại điện tử chuyên cung cấp nước hoa. Trực tiếp đảm nhận vai trò phát triển Frontend và Backend cho phân hệ Quản lý người bán (Seller) và xây dựng một phần chức năng điều phối cho bộ phận Giao hàng (Shipper).`,
-      tech: ['Frontend', 'Backend', 'Database', 'Software Engineering'],
-      link: 'https://github.com/TruongAnhKietK49/MuaRightWeb',
-      linkType: 'github'
+      title: 'Phân tích Dữ liệu Không khí (PM2.5)',
+      img: './images/pm25-modeling.png',
+      desc: `Ứng dụng mô hình hóa đa tầng tích hợp phương trình vi phân (ODE Box Model) và phân phối Poisson để phân tích dữ liệu bụi mịn PM2.5, đánh giá tác động phát thải và dự báo rủi ro sức khỏe hô hấp.`,
+      tech: ['ODE Box Model', 'Poisson Regression', 'Python', 'Mathematical Modeling'],
+      github: 'https://github.com/SGHPK0905/PPNCKH_5Bros',
+      pdf: './cert/PM25_Mathematical_Modeling.pdf'
+    },
+    4: {
+      title: 'Mô phỏng Máy giặt Thông minh (Fuzzy Logic)',
+      img: './images/fuzzy-washer.png',
+      desc: `Thiết kế bộ điều khiển logic mờ đa biến bằng Python (scikit-fuzzy) kết hợp giao diện Streamlit tương tác để tự động hóa chu trình giặt (lượng nước, nhiệt độ, thời gian, tốc độ vắt) và mô phỏng tham số thời gian thực.`,
+      tech: ['Python', 'scikit-fuzzy', 'Streamlit', 'Fuzzy Control'],
+      github: 'https://github.com/SGHPK0905/Intelligent-Computing',
+      pdf: './cert/Fuzzy_Smart_Washing_Machine.pdf'
+    },
+    5: {
+      title: 'CyberViz5: Phân tích Gian lận Thương mại Điện tử',
+      img: './images/cyberviz5.png',
+      desc: `Trực quan hóa dữ liệu và phân tích rủi ro gian lận giao dịch trên tập dữ liệu IEEE-CIS Fraud Detection (590.540 giao dịch), xây dựng dashboard tương tác đa chiều theo dõi xu hướng LOESS, khoảng tin cậy Wilson và điều tra điểm nóng gian lận.`,
+      tech: ['Python', 'IEEE-CIS', 'LOESS', 'Data Visualization'],
+      github: 'https://github.com/SGHPK0905/-CyberViz5'
+    },
+    6: {
+      title: 'Image Captioning & Chuyển ngữ Anh–Việt',
+      img: './images/image-captioning.png',
+      desc: `Xây dựng quy trình Deep Learning tự động sinh chú thích ảnh trên Flickr8k (ResNet-50/ViT-B/16, Bahdanau Spatial Attention, Transformer Decoder) kết hợp giải mã Beam Search và mô hình EnViT5 chuyển ngữ Anh–Việt thích ứng ngữ cảnh.`,
+      tech: ['PyTorch', 'ResNet-50', 'ViT-B/16', 'Bahdanau Attention', 'EnViT5'],
+      github: 'https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231'
     }
   };
 
   function openModal(id) {
     const p = projects[id];
     if (!p) return;
-    
-    // Tùy biến Nút bấm (Link) dựa theo loại dự án
-    let linkIcon = p.linkType === 'github' ? 'ph-github-logo' : 'ph-file-pdf';
-    let linkText = p.linkType === 'github' ? 'Xem trên GitHub' : 'Đọc bài báo nghiên cứu';
+
+    const links = [];
+    if (p.github) {
+      links.push(`<a href="${p.github}" target="_blank" class="modal-link"><i class="ph ph-github-logo"></i> Xem trên GitHub</a>`);
+    }
+    if (p.pdf) {
+      const cls = p.github ? 'modal-link secondary' : 'modal-link';
+      links.push(`<a href="${p.pdf}" target="_blank" class="${cls}"><i class="ph ph-file-pdf"></i> Đọc báo cáo PDF</a>`);
+    }
 
     content.innerHTML = `
       <img src="${p.img}" alt="${p.title}" />
@@ -198,9 +223,9 @@
       <div class="modal-tech-list">
         ${p.tech.map(t => `<span>${t}</span>`).join('')}
       </div>
-      <a href="${p.link}" target="_blank" class="modal-link">
-        <i class="ph ${linkIcon}"></i> ${linkText}
-      </a>
+      <div class="modal-links">
+        ${links.join('')}
+      </div>
     `;
     overlay.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -211,9 +236,8 @@
     document.body.style.overflow = '';
   }
 
-  // Lắng nghe sự kiện click vào các thẻ project-card
+  // Listen to project-card clicks
   document.querySelector('.projects-grid').addEventListener('click', e => {
-    // Nếu click vào thẻ overlay-btn bên trong card thì không hiện modal (để nó nhảy link luôn)
     if (e.target.closest('.overlay-btn') || e.target.closest('.card-link')) return;
 
     const card = e.target.closest('.project-card');
@@ -225,11 +249,12 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 })();
 
+
 /* ══════════════════════════════════════════════════════
    6. CONTACT FORM VALIDATION
    ══════════════════════════════════════════════════════ */
 (function initContactForm() {
-  const form    = document.getElementById('contactForm');
+  const form = document.getElementById('contactForm');
   if (!form) return;
 
   const fields = {
@@ -296,20 +321,24 @@
 
 
 /* ══════════════════════════════════════════════════════
-   7. TYPING EFFECT (optional hero subtitle enhancement)
+   7. TYPING EFFECT (hero subtitle badge)
    ══════════════════════════════════════════════════════ */
 (function initTypingBadge() {
-  const tag = document.querySelector('.hero-tag');
-  if (!tag) return;
-  const texts = ['AI Engineer · Student', 'Computer Vision', 'Generative AI', 'Deep Learning'];
-  let i = 0, charIdx = 0, deleting = false;
+  const target = document.getElementById('typingText');
+  if (!target) return;
+  const texts = [
+    'Data Science · Edge AI & Security',
+    'Big Data & SOC Systems',
+    'Deep Learning & Computer Vision',
+    'Mathematical Modeling & AI'
+  ];
+  let i = 0, charIdx = texts[0].length, deleting = true;
 
-  // Only run after first text is shown
   setTimeout(function tick() {
     const current = texts[i];
     if (!deleting) {
       charIdx++;
-      tag.childNodes[1].textContent = current.slice(0, charIdx);
+      target.textContent = current.slice(0, charIdx);
       if (charIdx === current.length) {
         deleting = true;
         setTimeout(tick, 1800);
@@ -317,13 +346,13 @@
       }
     } else {
       charIdx--;
-      tag.childNodes[1].textContent = current.slice(0, charIdx);
+      target.textContent = current.slice(0, charIdx);
       if (charIdx === 0) {
         deleting = false;
         i = (i + 1) % texts.length;
       }
     }
-    setTimeout(tick, deleting ? 50 : 90);
+    setTimeout(tick, deleting ? 45 : 85);
   }, 2400);
 })();
 

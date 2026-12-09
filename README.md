@@ -1,50 +1,27 @@
-# 🤖 AI Engineer Portfolio
+# Data Science & Edge AI Portfolio
 
-Portfolio website cá nhân - **Ngô Ý Nhi** 
----
+Portfolio website cá nhân — **Nguyễn Trương Cao Sơn** (Khoa học Dữ liệu, Trường Đại học Sài Gòn).
 
+## Thông tin chính
 
-## 🛠 Công nghệ sử dụng
+- **Chuyên ngành:** Khoa học Dữ liệu (2023–2026) — Trường Đại học Sài Gòn (SGU)
+- **Định hướng:** Data Science, Edge AI, Kiến trúc Vi xử lý (SoC), Big Data & An toàn thông tin (SOC)
+- **Email:** sonpropk@gmail.com
+- **GitHub:** https://github.com/SGHPK0905
+- **Chứng chỉ tiếng Anh:** [EF SET (Reading & Writing B2)](https://cert.efset.org/vi/X3acjM)
+
+## Công nghệ sử dụng
 
 | Công nghệ | Mục đích |
 |-----------|----------|
 | HTML5 | Cấu trúc trang |
 | CSS3 (Grid + Flexbox) | Layout và styling |
-| Vanilla JavaScript | Tương tác và animation |
+| Vanilla JavaScript | Tương tác, modal và animation |
 
----
+## Cách chạy project
 
-## 🚀 Cách chạy project
-
-### Cách 1: Mở trực tiếp
 ```bash
-# Chỉ cần double-click file index.html
-# hoặc kéo thả vào trình duyệt
-```
-
-### Cách 2: Dùng Live Server (VS Code)
-```bash
-# Cài extension "Live Server" trong VS Code
-# Click chuột phải vào index.html → "Open with Live Server"
-```
-
-### Cách 3: Dùng Python HTTP server
-```bash
-cd portfolio/
+cd introducemyself
 python -m http.server 8000
 # Mở trình duyệt: http://localhost:8000
 ```
----
-
-## Development Process
-
-### Bước 1 — Thiết kế layout
-- Xác định color palette
-- Phác thảo wireframe: Hero → About → Projects → Certs → Contact
-- Chuẩn bị trước các hình ảnh liên quan muốn hiển thị (như avata, file chứng chỉ, file dự án)
-### Bước 2 — Code HTML structure
-### Bước 3 — Styling CSS
-- CSS Custom Properties cho toàn bộ design tokens
-- Grid + Flexbox cho layout responsive
-- CSS animations thuần: keyframes, transitions, transforms
-### Bước 4 — Thêm JavaScript
